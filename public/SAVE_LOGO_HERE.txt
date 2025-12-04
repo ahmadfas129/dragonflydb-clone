@@ -1,0 +1,24 @@
+📍 SAVE YOUR DRAGONFLY LOGO HERE
+====================================
+
+Please save your Dragonfly DB logo image with the following name:
+
+📁 File Name: dragonfly-logo.png
+
+📍 Location: This folder (public/)
+
+Full path: d:\Muaz websites\dragonflydb-clone\public\dragonfly-logo.png
+
+✅ After saving the logo file here, refresh your browser to see the logo on:
+   - Navbar (top navigation)
+   - Footer (bottom of page)
+   - Dashboard page
+   - Admin dashboard page
+
+💡 Tip: Make sure the logo is:
+   - PNG format with transparent background (recommended)
+   - Square aspect ratio (or the logo will be scaled to fit)
+   - Good resolution (at least 200x200px for crisp display)
+
+🔄 The logo has already been integrated into all components!
+   Just save the file and reload the page.
